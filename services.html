@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Services — NEXUS Studio</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="loader"><div class="loader-text">NEXUS</div><div class="loader-bar"><div class="loader-bar-inner"></div></div></div>
+  <div class="noise-overlay"></div>
+  <div class="page-transition"></div>
+  <div class="cursor-dot"></div>
+  <div class="cursor-ring"></div>
+  <div class="blob-container"><div class="blob blob-1"></div><div class="blob blob-2"></div><div class="blob blob-3"></div></div>
+
+  <nav class="navbar scrolled">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">NEXUS</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li>
+        <li><a href="services.html" class="active">Services</a></li><li><a href="portfolio.html">Work</a></li>
+        <li><a href="blog.html">Journal</a></li><li><a href="contact.html" class="nav-cta magnetic">Let's Talk</a></li>
+      </ul>
+      <div class="hamburger"><span></span><span></span><span></span></div>
+    </div>
+  </nav>
+  <div class="mobile-menu"><a href="index.html">Home</a><a href="about.html">About</a><a href="services.html">Services</a><a href="portfolio.html">Work</a><a href="blog.html">Journal</a><a href="contact.html">Contact</a></div>
+
+  <!-- Hero with Video Background -->
+  <section class="hero" style="min-height: 70vh;">
+    <div class="hero-video-container">
+      <video class="video-bg" autoplay muted loop playsinline>
+        <source src="https://videos.pexels.com/video-files/5726794/5726794-uhd_2560_1440_24fps.mp4" type="video/mp4">
+      </video>
+      <div class="video-overlay"></div>
+    </div>
+    <div class="hero-content">
+      <span class="section-label">Our Services</span>
+      <h1 style="font-size: clamp(2.5rem, 7vw, 5rem); margin-top: 1rem;">What we <span class="gradient-text">create</span></h1>
+      <p style="max-width: 700px;">From concept to launch and beyond — we offer end-to-end digital services that transform ideas into unforgettable experiences.</p>
+    </div>
+  </section>
+
+  <!-- Detailed Services -->
+  <section class="section">
+    <div class="section-inner">
+      <div class="services-grid stagger-parent">
+        <div class="glass-card glass-card-glow service-card stagger-child tilt" style="grid-column: span 2;">
+          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; align-items: center;">
+            <div>
+              <div class="service-icon cyan">✦</div>
+              <h3 style="font-size: 1.5rem;">UI/UX Design</h3>
+              <p style="margin-bottom: 1rem;">We design interfaces that feel intuitive, look stunning, and drive results. Every screen is crafted with purpose — from wireframes to pixel-perfect prototypes.</p>
+              <div style="display: flex; flex-wrap: wrap; gap: 0.5rem;">
+                <span style="padding: 0.3rem 0.8rem; background: rgba(0,240,255,0.1); border-radius: 100px; font-size: 0.75rem; color: var(--cyan);">User Research</span>
+                <span style="padding: 0.3rem 0.8rem; background: rgba(0,240,255,0.1); border-radius: 100px; font-size: 0.75rem; color: var(--cyan);">Wireframing</span>
+                <span style="padding: 0.3rem 0.8rem; background: rgba(0,240,255,0.1); border-radius: 100px; font-size: 0.75rem; color: var(--cyan);">Prototyping</span>
+                <span style="padding: 0.3rem 0.8rem; background: rgba(0,240,255,0.1); border-radius: 100px; font-size: 0.75rem; color: var(--cyan);">Design Systems</span>
+              </div>
+            </div>
+            <div class="studio-image" style="aspect-ratio: 4/3;">
+              <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?w=600&h=450&fit=crop" alt="UI/UX Design process" loading="lazy">
+            </div>
+          </div>
+        </div>
+
+        <div class="glass-card glass-card-glow service-card stagger-child tilt">
+          <div class="service-icon magenta">◈</div>
+          <h3>Web Development</h3>
+          <p>Modern frameworks, blazing performance, accessible by default. We build with React, Next.js, Vue, and cutting-edge tools.</p>
+          <div style="display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 1rem;">
+            <span style="padding: 0.3rem 0.8rem; background: rgba(255,0,229,0.1); border-radius: 100px; font-size: 0.75rem; color: var(--magenta);">React</span>
+            <span style="padding: 0.3rem 0.8rem; background: rgba(255,0,229,0.1); border-radius: 100px; font-size: 0.75rem; color: var(--magenta);">Next.js</span>
+            <span style="padding: 0.3rem 0.8rem; background: rgba(255,0,229,0.1); border-radius: 100px; font-size: 0.75rem; color: var(--magenta);">TypeScript</span>
+          </div>
+          <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=400&h=250&fit=crop" alt="Code on screen" loading="lazy" style="width: 100%; border-radius: 12px; margin-top: 1rem; aspect-ratio: 16/10; object-fit: cover;">
+        </div>
+
+        <div class="glass-card glass-card-glow service-card stagger-child tilt">
+          <div class="service-icon violet">⬡</div>
+          <h3>3D & Motion</h3>
+          <p>Three.js, WebGL, GSAP — we bring interfaces to life with cinematic motion and immersive 3D worlds.</p>
+          <div style="display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 1rem;">
+            <span style="padding: 0.3rem 0.8rem; background: rgba(123,97,255,0.1); border-radius: 100px; font-size: 0.75rem; color: var(--violet);">Three.js</span>
+            <span style="padding: 0.3rem 0.8rem; background: rgba(123,97,255,0.1); border-radius: 100px; font-size: 0.75rem; color: var(--violet);">GSAP</span>
+            <span style="padding: 0.3rem 0.8rem; background: rgba(123,97,255,0.1); border-radius: 100px; font-size: 0.75rem; color: var(--violet);">WebGL</span>
+          </div>
+          <img src="https://images.unsplash.com/photo-1633356122544-f134324a6cee?w=400&h=250&fit=crop" alt="3D visualization" loading="lazy" style="width: 100%; border-radius: 12px; margin-top: 1rem; aspect-ratio: 16/10; object-fit: cover;">
+        </div>
+
+        <div class="glass-card glass-card-glow service-card stagger-child tilt">
+          <div class="service-icon gold">◎</div>
+          <h3>Brand Identity</h3>
+          <p>Logos, typography, color palettes, and complete design systems. We craft identities that resonate and endure.</p>
+          <img src="https://images.unsplash.com/photo-1558655146-9f40138edfeb?w=400&h=250&fit=crop" alt="Brand identity design" loading="lazy" style="width: 100%; border-radius: 12px; margin-top: 1rem; aspect-ratio: 16/10; object-fit: cover;">
+        </div>
+
+        <div class="glass-card glass-card-glow service-card stagger-child tilt">
+          <div class="service-icon green">△</div>
+          <h3>AI Integration</h3>
+          <p>Chatbots, recommendation engines, content generation, and predictive UX. AI that feels helpful, not gimmicky.</p>
+          <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?w=400&h=250&fit=crop" alt="AI technology" loading="lazy" style="width: 100%; border-radius: 12px; margin-top: 1rem; aspect-ratio: 16/10; object-fit: cover;">
+        </div>
+
+        <div class="glass-card glass-card-glow service-card stagger-child tilt">
+          <div class="service-icon cyan">◇</div>
+          <h3>Performance & SEO</h3>
+          <p>Speed is a feature. We optimize Core Web Vitals, implement edge caching, and ensure top search visibility.</p>
+          <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=400&h=250&fit=crop" alt="Analytics dashboard" loading="lazy" style="width: 100%; border-radius: 12px; margin-top: 1rem; aspect-ratio: 16/10; object-fit: cover;">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Process -->
+  <section class="section">
+    <div class="section-inner">
+      <div class="section-header reveal">
+        <span class="section-label">Our Process</span>
+        <h2 class="section-title">How we bring <span class="text-gradient-animated">visions to life</span></h2>
+      </div>
+      <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem;" class="stagger-parent">
+        <div class="glass-card stagger-child" style="text-align: center; padding: 2.5rem 1.5rem;">
+          <div style="font-family: 'Space Grotesk'; font-size: 3rem; font-weight: 700; background: linear-gradient(135deg, var(--cyan), var(--violet)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; margin-bottom: 1rem;">01</div>
+          <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=300&h=200&fit=crop" alt="Discovery meeting" loading="lazy" style="width: 100%; border-radius: 12px; aspect-ratio: 3/2; object-fit: cover; margin-bottom: 1rem;">
+          <h3 style="font-size: 1.1rem; margin-bottom: 0.75rem;">Discover</h3>
+          <p style="color: var(--text-secondary); font-size: 0.875rem; line-height: 1.7;">Deep dive into your brand, audience, and goals. We listen before we create.</p>
+        </div>
+        <div class="glass-card stagger-child" style="text-align: center; padding: 2.5rem 1.5rem;">
+          <div style="font-family: 'Space Grotesk'; font-size: 3rem; font-weight: 700; background: linear-gradient(135deg, var(--magenta), var(--gold)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; margin-bottom: 1rem;">02</div>
+          <img src="https://images.unsplash.com/photo-1586717791821-3f44a563fa4c?w=300&h=200&fit=crop" alt="Design wireframes" loading="lazy" style="width: 100%; border-radius: 12px; aspect-ratio: 3/2; object-fit: cover; margin-bottom: 1rem;">
+          <h3 style="font-size: 1.1rem; margin-bottom: 0.75rem;">Design</h3>
+          <p style="color: var(--text-secondary); font-size: 0.875rem; line-height: 1.7;">Wireframes, prototypes, and pixel-perfect mockups. Iteration until it's right.</p>
+        </div>
+        <div class="glass-card stagger-child" style="text-align: center; padding: 2.5rem 1.5rem;">
+          <div style="font-family: 'Space Grotesk'; font-size: 3rem; font-weight: 700; background: linear-gradient(135deg, var(--violet), var(--cyan)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; margin-bottom: 1rem;">03</div>
+          <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=300&h=200&fit=crop" alt="Development" loading="lazy" style="width: 100%; border-radius: 12px; aspect-ratio: 3/2; object-fit: cover; margin-bottom: 1rem;">
+          <h3 style="font-size: 1.1rem; margin-bottom: 0.75rem;">Build</h3>
+          <p style="color: var(--text-secondary); font-size: 0.875rem; line-height: 1.7;">Clean code, modern frameworks, performance-first architecture. Ship fast, ship right.</p>
+        </div>
+        <div class="glass-card stagger-child" style="text-align: center; padding: 2.5rem 1.5rem;">
+          <div style="font-family: 'Space Grotesk'; font-size: 3rem; font-weight: 700; background: linear-gradient(135deg, var(--green), var(--cyan)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; margin-bottom: 1rem;">04</div>
+          <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=300&h=200&fit=crop" alt="Launch and analytics" loading="lazy" style="width: 100%; border-radius: 12px; aspect-ratio: 3/2; object-fit: cover; margin-bottom: 1rem;">
+          <h3 style="font-size: 1.1rem; margin-bottom: 0.75rem;">Launch & Grow</h3>
+          <p style="color: var(--text-secondary); font-size: 0.875rem; line-height: 1.7;">Deploy, monitor, iterate. We stick around to ensure long-term success.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Video Showcase -->
+  <section class="video-section">
+    <video class="video-bg" autoplay muted loop playsinline>
+      <source src="https://videos.pexels.com/video-files/3571264/3571264-uhd_2560_1440_30fps.mp4" type="video/mp4">
+    </video>
+    <div class="video-overlay"></div>
+    <div class="video-section-content reveal">
+      <span class="section-label">Our Toolkit</span>
+      <h2 class="section-title" style="margin-bottom: 1rem;">Powered by the <span class="text-gradient-animated">best tools on Earth</span></h2>
+      <p style="color: var(--text-secondary); max-width: 600px; margin: 0 auto 2rem; line-height: 1.8;">Figma, React, Three.js, GSAP, Next.js, Blender, Framer Motion, Tailwind CSS, Vercel, and dozens more — we pick the perfect tool for every job.</p>
+    </div>
+  </section>
+
+  <!-- Pricing -->
+  <section class="section">
+    <div class="section-inner">
+      <div class="section-header reveal">
+        <span class="section-label">Pricing</span>
+        <h2 class="section-title">Investment in <span class="text-gradient-animated">excellence</span></h2>
+        <p class="section-subtitle">Transparent pricing for world-class work.</p>
+      </div>
+      <div class="pricing-grid stagger-parent">
+        <div class="glass-card pricing-card stagger-child tilt">
+          <div class="pricing-label">Starter</div>
+          <div class="pricing-price">$5k<span>+</span></div>
+          <p class="pricing-desc">For emerging brands ready to make their mark</p>
+          <ul class="pricing-features">
+            <li>5-page responsive website</li><li>Custom UI/UX design</li><li>Basic animations</li>
+            <li>SEO optimization</li><li>30-day support</li>
+          </ul>
+          <a href="contact.html" class="btn-secondary magnetic" style="width: 100%; justify-content: center;">Get Started</a>
+        </div>
+        <div class="glass-card pricing-card featured stagger-child tilt">
+          <div class="pricing-label">Professional</div>
+          <div class="pricing-price">$15k<span>+</span></div>
+          <p class="pricing-desc">Our most popular package for ambitious projects</p>
+          <ul class="pricing-features">
+            <li>10+ page custom website</li><li>Advanced UI/UX + prototyping</li><li>3D & motion design</li>
+            <li>CMS integration</li><li>Performance optimization</li><li>90-day support</li>
+          </ul>
+          <a href="contact.html" class="btn-primary magnetic" style="width: 100%; justify-content: center;">Get Started</a>
+        </div>
+        <div class="glass-card pricing-card stagger-child tilt">
+          <div class="pricing-label">Enterprise</div>
+          <div class="pricing-price">Custom</div>
+          <p class="pricing-desc">For large-scale platforms and ongoing partnerships</p>
+          <ul class="pricing-features">
+            <li>Unlimited pages & features</li><li>Dedicated team</li><li>Custom WebGL / Three.js</li>
+            <li>AI integration</li><li>Priority support</li><li>Monthly retainer available</li>
+          </ul>
+          <a href="contact.html" class="btn-secondary magnetic" style="width: 100%; justify-content: center;">Contact Us</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section" style="text-align: center;">
+    <div class="section-inner reveal">
+      <span class="section-label">Let's Talk</span>
+      <h2 class="section-title" style="margin-bottom: 1.5rem;">Have a project in <span class="text-gradient-animated">mind</span>?</h2>
+      <a href="contact.html" class="btn-primary magnetic" style="font-size: 1.1rem; padding: 1.2rem 2.5rem;">Start a Project →</a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-grid">
+        <div class="footer-brand"><a href="index.html" class="nav-logo">NEXUS</a><p>A next-generation design studio pushing the boundaries of what's possible on the web.</p></div>
+        <div class="footer-col"><h4>Navigate</h4><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="services.html">Services</a></li><li><a href="portfolio.html">Portfolio</a></li><li><a href="blog.html">Journal</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+        <div class="footer-col"><h4>Services</h4><ul><li><a href="services.html">UI/UX Design</a></li><li><a href="services.html">Web Development</a></li><li><a href="services.html">3D & Motion</a></li><li><a href="services.html">Brand Identity</a></li></ul></div>
+        <div class="footer-col"><h4>Connect</h4><ul><li><a href="#">Twitter / X</a></li><li><a href="#">Instagram</a></li><li><a href="#">Dribbble</a></li><li><a href="#">GitHub</a></li></ul></div>
+      </div>
+      <div class="footer-bottom"><span>&copy; 2026 NEXUS Studio. All rights reserved.</span><div class="footer-socials"><a href="#">𝕏</a><a href="#">◎</a><a href="#">◉</a><a href="#">⌘</a></div></div>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

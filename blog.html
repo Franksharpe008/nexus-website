@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Journal — NEXUS Studio</title>
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .blog-featured { display: grid; grid-template-columns: 1.2fr 1fr; gap: 2.5rem; margin-bottom: 3rem; align-items: center; }
+    .blog-featured-image { border-radius: 24px; overflow: hidden; aspect-ratio: 16/10; position: relative; }
+    .blog-featured-image img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.8s cubic-bezier(0.16, 1, 0.3, 1); }
+    .blog-featured-image:hover img { transform: scale(1.05); }
+    .blog-featured-image::after { content: ''; position: absolute; inset: 0; background: linear-gradient(135deg, rgba(0,240,255,0.1), transparent); pointer-events: none; }
+    .blog-featured-content h2 { font-size: 2rem; font-weight: 700; margin-bottom: 1rem; line-height: 1.3; }
+    .blog-featured-content p { color: var(--text-secondary); line-height: 1.8; margin-bottom: 1.5rem; }
+    .tag-list { display: flex; gap: 0.5rem; flex-wrap: wrap; }
+    .tag { padding: 0.3rem 0.8rem; background: rgba(0,240,255,0.08); border: 1px solid rgba(0,240,255,0.15); border-radius: 100px; font-size: 0.7rem; color: var(--cyan); font-weight: 500; }
+    .newsletter-section { background: linear-gradient(135deg, rgba(0,240,255,0.05), rgba(255,0,229,0.05)); border: 1px solid var(--glass-border); border-radius: 24px; padding: 4rem; text-align: center; margin-top: 3rem; }
+    .newsletter-form { display: flex; gap: 1rem; max-width: 500px; margin: 2rem auto 0; }
+    .newsletter-form input { flex: 1; padding: 1rem 1.25rem; background: rgba(255,255,255,0.03); border: 1px solid var(--glass-border); border-radius: 100px; color: var(--text-primary); font-family: 'Inter', sans-serif; font-size: 0.95rem; outline: none; transition: all 0.3s; }
+    .newsletter-form input:focus { border-color: var(--cyan); box-shadow: 0 0 20px rgba(0,240,255,0.1); }
+  </style>
+</head>
+<body>
+  <div class="loader"><div class="loader-text">NEXUS</div><div class="loader-bar"><div class="loader-bar-inner"></div></div></div>
+  <div class="noise-overlay"></div>
+  <div class="page-transition"></div>
+  <div class="cursor-dot"></div>
+  <div class="cursor-ring"></div>
+  <div class="blob-container"><div class="blob blob-1"></div><div class="blob blob-2"></div><div class="blob blob-3"></div></div>
+
+  <nav class="navbar scrolled">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">NEXUS</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li><li><a href="portfolio.html">Work</a></li>
+        <li><a href="blog.html" class="active">Journal</a></li><li><a href="contact.html" class="nav-cta magnetic">Let's Talk</a></li>
+      </ul>
+      <div class="hamburger"><span></span><span></span><span></span></div>
+    </div>
+  </nav>
+  <div class="mobile-menu"><a href="index.html">Home</a><a href="about.html">About</a><a href="services.html">Services</a><a href="portfolio.html">Work</a><a href="blog.html">Journal</a><a href="contact.html">Contact</a></div>
+
+  <!-- Hero with Video Background -->
+  <section class="hero" style="min-height: 65vh;">
+    <div class="hero-video-container">
+      <video class="video-bg" autoplay muted loop playsinline poster="https://images.unsplash.com/photo-1499750310107-5fef28a66643?w=1920&h=1080&fit=crop">
+        <source src="https://videos.pexels.com/video-files/5726794/5726794-uhd_2560_1440_24fps.mp4" type="video/mp4">
+      </video>
+      <div class="video-overlay"></div>
+    </div>
+    <div class="hero-content">
+      <span class="section-label">The Journal</span>
+      <h1 style="font-size: clamp(2.5rem, 7vw, 5rem); margin-top: 1rem;">Thoughts on <span class="gradient-text">design</span>,<br>tech & craft</h1>
+      <p style="max-width: 700px;">Insights, tutorials, and reflections from our team on the evolving landscape of digital design and development.</p>
+    </div>
+  </section>
+
+  <!-- Featured Article -->
+  <section class="section" style="padding-top: 0;">
+    <div class="section-inner">
+      <div class="blog-featured reveal">
+        <div class="blog-featured-image">
+          <img src="https://images.unsplash.com/photo-1535223289827-42f1e9919769?w=800&h=500&fit=crop" alt="Spatial computing and web design" loading="lazy">
+        </div>
+        <div class="blog-featured-content">
+          <div class="blog-meta" style="display: flex; gap: 1rem; font-size: 0.8rem; color: var(--text-secondary); margin-bottom: 1rem;">
+            <span>March 28, 2026</span><span>&bull;</span><span>12 min read</span>
+          </div>
+          <h2>The Future of Web Design: Beyond Glassmorphism and Into Spatial Computing</h2>
+          <p>As we step into 2026, the boundaries between physical and digital are dissolving. Spatial computing, AI-driven interfaces, and immersive 3D experiences are redefining what it means to "design for the web."</p>
+          <div class="tag-list">
+            <span class="tag">Design Trends</span><span class="tag">Spatial Computing</span><span class="tag">2026</span>
+          </div>
+          <a href="#" class="btn-primary magnetic" style="margin-top: 1.5rem; width: fit-content;">Read Article →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Articles Grid -->
+  <section class="section" style="padding-top: 0;">
+    <div class="section-inner">
+      <div class="section-header reveal" style="text-align: left; margin-bottom: 2rem;">
+        <h2 class="section-title" style="font-size: 1.5rem;">Latest Articles</h2>
+      </div>
+
+      <div class="blog-grid stagger-parent">
+        <div class="glass-card blog-card stagger-child tilt" style="padding: 0;">
+          <div class="blog-cover-wrap">
+            <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?w=600&h=375&fit=crop" alt="Color theory" class="blog-cover-img" loading="lazy">
+          </div>
+          <div class="blog-body" style="padding: 1.5rem;">
+            <div class="blog-meta"><span>Mar 15, 2026</span><span>&bull;</span><span>8 min</span></div>
+            <h3>Mastering Color Theory for Digital Interfaces: A Practical Guide</h3>
+            <p>How to create color systems that are accessible, emotionally resonant, and visually stunning.</p>
+            <div class="tag-list" style="margin-top: 0.75rem;"><span class="tag">Design</span><span class="tag">Color</span></div>
+            <a href="#" class="blog-read">Read more →</a>
+          </div>
+        </div>
+
+        <div class="glass-card blog-card stagger-child tilt" style="padding: 0;">
+          <div class="blog-cover-wrap">
+            <img src="https://images.unsplash.com/photo-1504639725590-34d0984388bd?w=600&h=375&fit=crop" alt="Performance optimization" class="blog-cover-img" loading="lazy">
+          </div>
+          <div class="blog-body" style="padding: 1.5rem;">
+            <div class="blog-meta"><span>Mar 8, 2026</span><span>&bull;</span><span>6 min</span></div>
+            <h3>Performance Budgets: Why Every Millisecond Matters in 2026</h3>
+            <p>A deep dive into Core Web Vitals, edge computing, and the techniques we use to ship sub-second loads.</p>
+            <div class="tag-list" style="margin-top: 0.75rem;"><span class="tag">Performance</span><span class="tag">DevOps</span></div>
+            <a href="#" class="blog-read">Read more →</a>
+          </div>
+        </div>
+
+        <div class="glass-card blog-card stagger-child tilt" style="padding: 0;">
+          <div class="blog-cover-wrap">
+            <img src="https://images.unsplash.com/photo-1633356122544-f134324a6cee?w=600&h=375&fit=crop" alt="Three.js WebGL" class="blog-cover-img" loading="lazy">
+          </div>
+          <div class="blog-body" style="padding: 1.5rem;">
+            <div class="blog-meta"><span>Feb 28, 2026</span><span>&bull;</span><span>10 min</span></div>
+            <h3>Three.js in Production: Lessons from Building 50+ WebGL Experiences</h3>
+            <p>Performance pitfalls, browser quirks, and the patterns that separate amateur 3D from production-grade WebGL.</p>
+            <div class="tag-list" style="margin-top: 0.75rem;"><span class="tag">Three.js</span><span class="tag">WebGL</span></div>
+            <a href="#" class="blog-read">Read more →</a>
+          </div>
+        </div>
+
+        <div class="glass-card blog-card stagger-child tilt" style="padding: 0;">
+          <div class="blog-cover-wrap">
+            <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?w=600&h=375&fit=crop" alt="AI design" class="blog-cover-img" loading="lazy">
+          </div>
+          <div class="blog-body" style="padding: 1.5rem;">
+            <div class="blog-meta"><span>Feb 15, 2026</span><span>&bull;</span><span>7 min</span></div>
+            <h3>AI-Assisted Design: Where Human Creativity Meets Machine Intelligence</h3>
+            <p>Our workflow for using generative AI as a creative partner — not a replacement — in the design process.</p>
+            <div class="tag-list" style="margin-top: 0.75rem;"><span class="tag">AI</span><span class="tag">Workflow</span></div>
+            <a href="#" class="blog-read">Read more →</a>
+          </div>
+        </div>
+
+        <div class="glass-card blog-card stagger-child tilt" style="padding: 0;">
+          <div class="blog-cover-wrap">
+            <img src="https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?w=600&h=375&fit=crop" alt="Design systems" class="blog-cover-img" loading="lazy">
+          </div>
+          <div class="blog-body" style="padding: 1.5rem;">
+            <div class="blog-meta"><span>Feb 1, 2026</span><span>&bull;</span><span>9 min</span></div>
+            <h3>Building Design Systems That Actually Scale: Beyond Component Libraries</h3>
+            <p>Design tokens, theming architecture, and the governance models that keep large systems coherent.</p>
+            <div class="tag-list" style="margin-top: 0.75rem;"><span class="tag">Design Systems</span><span class="tag">Scale</span></div>
+            <a href="#" class="blog-read">Read more →</a>
+          </div>
+        </div>
+
+        <div class="glass-card blog-card stagger-child tilt" style="padding: 0;">
+          <div class="blog-cover-wrap">
+            <img src="https://images.unsplash.com/photo-1573164713988-8665fc963095?w=600&h=375&fit=crop" alt="Accessibility" class="blog-cover-img" loading="lazy">
+          </div>
+          <div class="blog-body" style="padding: 1.5rem;">
+            <div class="blog-meta"><span>Jan 20, 2026</span><span>&bull;</span><span>5 min</span></div>
+            <h3>Accessibility Is Not Optional: A Studio's Guide to Inclusive Design</h3>
+            <p>Why WCAG compliance is just the starting point, and how we bake accessibility into every stage of our process.</p>
+            <div class="tag-list" style="margin-top: 0.75rem;"><span class="tag">Accessibility</span><span class="tag">Inclusive</span></div>
+            <a href="#" class="blog-read">Read more →</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Parallax Break -->
+      <section class="parallax-section" style="margin: 3rem -2rem; min-height: 35vh;">
+        <div class="parallax-bg" data-speed="0.3">
+          <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?w=1920&h=800&fit=crop" alt="Creative writing desk" loading="lazy">
+        </div>
+        <div class="video-overlay" style="opacity: 0.75;"></div>
+        <div class="parallax-content reveal">
+          <h2 class="section-title" style="font-size: clamp(1.5rem, 4vw, 3rem);">Ideas worth <span class="text-gradient-animated">sharing</span></h2>
+        </div>
+      </section>
+
+      <!-- Newsletter -->
+      <div class="newsletter-section reveal">
+        <span class="section-label">Stay in the Loop</span>
+        <h2 class="section-title" style="font-size: 2rem; margin-bottom: 0.75rem;">Subscribe to our <span class="text-gradient-animated">newsletter</span></h2>
+        <p style="color: var(--text-secondary); max-width: 500px; margin: 0 auto;">Get our latest articles, design resources, and studio updates delivered to your inbox. No spam, ever.</p>
+        <form class="newsletter-form" onsubmit="event.preventDefault(); this.querySelector('button').textContent='Subscribed ✓'; this.querySelector('button').style.background='linear-gradient(135deg, #00ff88, #00f0ff)';">
+          <input type="email" placeholder="your@email.com" required>
+          <button type="submit" class="btn-primary magnetic">Subscribe</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-grid">
+        <div class="footer-brand"><a href="index.html" class="nav-logo">NEXUS</a><p>A next-generation design studio.</p></div>
+        <div class="footer-col"><h4>Navigate</h4><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="services.html">Services</a></li><li><a href="portfolio.html">Portfolio</a></li><li><a href="blog.html">Journal</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+        <div class="footer-col"><h4>Services</h4><ul><li><a href="services.html">UI/UX Design</a></li><li><a href="services.html">Web Development</a></li><li><a href="services.html">3D & Motion</a></li><li><a href="services.html">Brand Identity</a></li></ul></div>
+        <div class="footer-col"><h4>Connect</h4><ul><li><a href="#">Twitter / X</a></li><li><a href="#">Instagram</a></li><li><a href="#">Dribbble</a></li><li><a href="#">GitHub</a></li></ul></div>
+      </div>
+      <div class="footer-bottom"><span>&copy; 2026 NEXUS Studio. All rights reserved.</span><div class="footer-socials"><a href="#">𝕏</a><a href="#">◎</a><a href="#">◉</a><a href="#">⌘</a></div></div>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

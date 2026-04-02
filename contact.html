@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — NEXUS Studio</title>
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .contact-hero-grid { display: grid; grid-template-columns: 1.2fr 1fr; gap: 4rem; align-items: start; }
+    .faq-list { margin-top: 2rem; }
+    .faq-item { border-bottom: 1px solid var(--glass-border); overflow: hidden; }
+    .faq-question { padding: 1.25rem 0; display: flex; justify-content: space-between; align-items: center; cursor: none; font-weight: 600; font-size: 1rem; transition: color 0.3s; }
+    .faq-question:hover { color: var(--cyan); }
+    .faq-question .icon { font-size: 1.25rem; transition: transform 0.3s; color: var(--cyan); }
+    .faq-item.active .faq-question .icon { transform: rotate(45deg); }
+    .faq-answer { max-height: 0; overflow: hidden; transition: max-height 0.4s ease, padding 0.4s ease; }
+    .faq-item.active .faq-answer { max-height: 200px; padding-bottom: 1.25rem; }
+    .faq-answer p { color: var(--text-secondary); font-size: 0.9rem; line-height: 1.7; }
+  </style>
+</head>
+<body>
+  <div class="loader"><div class="loader-text">NEXUS</div><div class="loader-bar"><div class="loader-bar-inner"></div></div></div>
+  <div class="noise-overlay"></div>
+  <div class="page-transition"></div>
+  <div class="cursor-dot"></div>
+  <div class="cursor-ring"></div>
+  <div class="blob-container"><div class="blob blob-1"></div><div class="blob blob-2"></div><div class="blob blob-3"></div></div>
+
+  <nav class="navbar scrolled">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">NEXUS</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li><li><a href="portfolio.html">Work</a></li>
+        <li><a href="blog.html">Journal</a></li><li><a href="contact.html" class="nav-cta magnetic active">Let's Talk</a></li>
+      </ul>
+      <div class="hamburger"><span></span><span></span><span></span></div>
+    </div>
+  </nav>
+  <div class="mobile-menu"><a href="index.html">Home</a><a href="about.html">About</a><a href="services.html">Services</a><a href="portfolio.html">Work</a><a href="blog.html">Journal</a><a href="contact.html">Contact</a></div>
+
+  <!-- Hero with Video -->
+  <section class="hero" style="min-height: 55vh;">
+    <div class="hero-video-container">
+      <video class="video-bg" autoplay muted loop playsinline>
+        <source src="https://videos.pexels.com/video-files/3253387/3253387-uhd_2560_1440_24fps.mp4" type="video/mp4">
+      </video>
+      <div class="video-overlay"></div>
+    </div>
+    <div class="hero-content">
+      <span class="section-label">Get in Touch</span>
+      <h1 style="font-size: clamp(2.5rem, 7vw, 5rem); margin-top: 1rem;">Let's start a <span class="gradient-text">conversation</span></h1>
+      <p style="max-width: 700px;">Whether you have a project in mind or just want to say hello, we'd love to hear from you. Every great project starts with a conversation.</p>
+    </div>
+  </section>
+
+  <!-- Contact Form + Info -->
+  <section class="section" style="padding-top: 0;">
+    <div class="section-inner">
+      <div class="contact-hero-grid">
+        <div class="reveal-left">
+          <h2 style="font-size: 1.75rem; margin-bottom: 0.5rem;">Send us a <span class="text-gradient-animated">message</span></h2>
+          <p style="color: var(--text-secondary); margin-bottom: 2rem; line-height: 1.7;">Fill out the form and we'll get back to you within 24 hours.</p>
+
+          <form id="contact-form" class="glass-card" style="padding: 2.5rem;">
+            <div class="form-row">
+              <div class="form-group"><label>Your Name</label><input type="text" placeholder="John Doe" required></div>
+              <div class="form-group"><label>Email</label><input type="email" placeholder="john@company.com" required></div>
+            </div>
+            <div class="form-group"><label>Company</label><input type="text" placeholder="Acme Inc."></div>
+            <div class="form-group"><label>What are you looking for?</label><input type="text" placeholder="Website redesign, new app, brand identity..."></div>
+            <div class="form-group"><label>Budget Range</label><input type="text" placeholder="$5k - $10k, $10k - $25k, $25k+"></div>
+            <div class="form-group"><label>Tell us about your project</label><textarea placeholder="Share your vision, goals, timeline, and any other details..."></textarea></div>
+            <button type="submit" class="btn-primary magnetic" style="width: 100%; justify-content: center; font-size: 1.05rem; padding: 1.1rem;">Send Message →</button>
+          </form>
+        </div>
+
+        <div class="reveal-right">
+          <h2 style="font-size: 1.75rem; margin-bottom: 2rem;">Contact <span class="text-gradient-animated">details</span></h2>
+
+          <div class="contact-detail">
+            <div class="contact-detail-icon">✉</div>
+            <div class="contact-detail-text"><strong>Email</strong>hello@nexusstudio.design</div>
+          </div>
+          <div class="contact-detail">
+            <div class="contact-detail-icon">☎</div>
+            <div class="contact-detail-text"><strong>Phone</strong>+1 (555) 234-5678</div>
+          </div>
+          <div class="contact-detail">
+            <div class="contact-detail-icon">◎</div>
+            <div class="contact-detail-text"><strong>Studio</strong>123 Design Avenue, Suite 400<br>San Francisco, CA 94102</div>
+          </div>
+          <div class="contact-detail">
+            <div class="contact-detail-icon">◷</div>
+            <div class="contact-detail-text"><strong>Hours</strong>Monday — Friday: 9am — 6pm PST<br>Weekends: By appointment</div>
+          </div>
+
+          <!-- Map with real image -->
+          <div class="contact-map" style="margin-top: 2rem;">
+            <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?w=800&h=450&fit=crop" alt="San Francisco cityscape" loading="lazy">
+          </div>
+
+          <!-- FAQ -->
+          <div class="faq-list" style="margin-top: 3rem;">
+            <h3 style="font-size: 1.25rem; margin-bottom: 1rem;">Frequently Asked</h3>
+            <div class="faq-item active">
+              <div class="faq-question" onclick="this.parentElement.classList.toggle('active')">
+                <span>What's your typical project timeline?</span><span class="icon">+</span>
+              </div>
+              <div class="faq-answer"><p>Most projects take 6-12 weeks from kickoff to launch, depending on scope. Simple websites can ship in 4 weeks; complex platforms may take 16+.</p></div>
+            </div>
+            <div class="faq-item">
+              <div class="faq-question" onclick="this.parentElement.classList.toggle('active')">
+                <span>Do you work with international clients?</span><span class="icon">+</span>
+              </div>
+              <div class="faq-answer"><p>Absolutely! About 60% of our clients are international. We're experienced with async workflows across time zones.</p></div>
+            </div>
+            <div class="faq-item">
+              <div class="faq-question" onclick="this.parentElement.classList.toggle('active')">
+                <span>What's included in your pricing?</span><span class="icon">+</span>
+              </div>
+              <div class="faq-answer"><p>All packages include design, development, testing, and post-launch support. We provide a detailed scope before any commitment.</p></div>
+            </div>
+            <div class="faq-item">
+              <div class="faq-question" onclick="this.parentElement.classList.toggle('active')">
+                <span>Can you work with our existing brand guidelines?</span><span class="icon">+</span>
+              </div>
+              <div class="faq-answer"><p>Yes! We love working within established brand systems and adapting them to the digital space.</p></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Studio Photo -->
+  <section class="parallax-section" style="min-height: 40vh;">
+    <div class="parallax-bg" data-speed="0.3">
+      <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=1920&h=800&fit=crop" alt="NEXUS studio" loading="lazy">
+    </div>
+    <div class="video-overlay" style="opacity: 0.7;"></div>
+    <div class="parallax-content reveal">
+      <h2 class="section-title" style="font-size: clamp(1.5rem, 4vw, 3rem);">Visit us at our <span class="text-gradient-animated">San Francisco studio</span></h2>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-grid">
+        <div class="footer-brand"><a href="index.html" class="nav-logo">NEXUS</a><p>A next-generation design studio.</p></div>
+        <div class="footer-col"><h4>Navigate</h4><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="services.html">Services</a></li><li><a href="portfolio.html">Portfolio</a></li><li><a href="blog.html">Journal</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+        <div class="footer-col"><h4>Services</h4><ul><li><a href="services.html">UI/UX Design</a></li><li><a href="services.html">Web Development</a></li><li><a href="services.html">3D & Motion</a></li><li><a href="services.html">Brand Identity</a></li></ul></div>
+        <div class="footer-col"><h4>Connect</h4><ul><li><a href="#">Twitter / X</a></li><li><a href="#">Instagram</a></li><li><a href="#">Dribbble</a></li><li><a href="#">GitHub</a></li></ul></div>
+      </div>
+      <div class="footer-bottom"><span>&copy; 2026 NEXUS Studio. All rights reserved.</span><div class="footer-socials"><a href="#">𝕏</a><a href="#">◎</a><a href="#">◉</a><a href="#">⌘</a></div></div>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

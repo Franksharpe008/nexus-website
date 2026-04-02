@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio — NEXUS Studio</title>
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .portfolio-filter { display: flex; gap: 0.75rem; justify-content: center; margin-bottom: 3rem; flex-wrap: wrap; }
+    .filter-btn { padding: 0.5rem 1.25rem; border: 1px solid var(--glass-border); border-radius: 100px; background: transparent; color: var(--text-secondary); font-family: 'Space Grotesk', sans-serif; font-size: 0.8rem; font-weight: 500; cursor: none; transition: all 0.3s; }
+    .filter-btn:hover, .filter-btn.active { background: rgba(0,240,255,0.1); border-color: var(--cyan); color: var(--cyan); }
+    .portfolio-grid-large { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.5rem; }
+    .portfolio-grid-large .portfolio-item.full-width { grid-column: span 2; aspect-ratio: 21/9; }
+    .case-study-badge { position: absolute; top: 1.5rem; right: 1.5rem; padding: 0.4rem 1rem; background: rgba(0,0,0,0.5); backdrop-filter: blur(10px); border: 1px solid rgba(255,255,255,0.1); border-radius: 100px; font-size: 0.7rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.1em; color: var(--cyan); z-index: 2; }
+  </style>
+</head>
+<body>
+  <div class="loader"><div class="loader-text">NEXUS</div><div class="loader-bar"><div class="loader-bar-inner"></div></div></div>
+  <div class="noise-overlay"></div>
+  <div class="page-transition"></div>
+  <div class="cursor-dot"></div>
+  <div class="cursor-ring"></div>
+  <div class="blob-container"><div class="blob blob-1"></div><div class="blob blob-2"></div><div class="blob blob-3"></div></div>
+
+  <nav class="navbar scrolled">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">NEXUS</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li><li><a href="portfolio.html" class="active">Work</a></li>
+        <li><a href="blog.html">Journal</a></li><li><a href="contact.html" class="nav-cta magnetic">Let's Talk</a></li>
+      </ul>
+      <div class="hamburger"><span></span><span></span><span></span></div>
+    </div>
+  </nav>
+  <div class="mobile-menu"><a href="index.html">Home</a><a href="about.html">About</a><a href="services.html">Services</a><a href="portfolio.html">Work</a><a href="blog.html">Journal</a><a href="contact.html">Contact</a></div>
+
+  <!-- Hero -->
+  <section class="hero" style="min-height: 60vh;">
+    <div class="hero-video-container">
+      <video class="video-bg" autoplay muted loop playsinline>
+        <source src="https://videos.pexels.com/video-files/5743206/5743206-uhd_2560_1440_30fps.mp4" type="video/mp4">
+      </video>
+      <div class="video-overlay"></div>
+    </div>
+    <div class="hero-content">
+      <span class="section-label">Our Work</span>
+      <h1 style="font-size: clamp(2.5rem, 7vw, 5rem); margin-top: 1rem;">Projects that <span class="gradient-text">speak</span></h1>
+      <p style="max-width: 700px;">A curated selection of our most impactful work — each project a unique story of collaboration, creativity, and craft.</p>
+    </div>
+  </section>
+
+  <!-- Portfolio -->
+  <section class="section" style="padding-top: 0;">
+    <div class="section-inner">
+      <div class="portfolio-filter reveal">
+        <button class="filter-btn active">All</button>
+        <button class="filter-btn">Web Design</button>
+        <button class="filter-btn">Development</button>
+        <button class="filter-btn">Branding</button>
+        <button class="filter-btn">3D / Motion</button>
+      </div>
+
+      <div class="portfolio-grid-large stagger-parent">
+        <!-- Project 1 - Full Width -->
+        <div class="portfolio-item full-width stagger-child reveal-scale">
+          <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=1400&h=600&fit=crop" alt="Astral Finance" class="portfolio-img">
+          <div class="case-study-badge">Case Study</div>
+          <div class="portfolio-overlay">
+            <span class="portfolio-tag">Web Experience &bull; Fintech</span>
+            <h3>Astral Finance</h3>
+            <p>A cosmic trading platform with real-time data visualization, WebGL star maps, and an interface that makes finance feel like exploration.</p>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="portfolio-item stagger-child reveal-scale">
+          <img src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=900&h=560&fit=crop" alt="Sonic Prism" class="portfolio-img">
+          <div class="portfolio-overlay">
+            <span class="portfolio-tag">Interactive &bull; Music</span>
+            <h3>Sonic Prism</h3>
+            <p>Audio-reactive 3D visualizer that turns any song into a mesmerizing light show</p>
+          </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="portfolio-item stagger-child reveal-scale">
+          <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=900&h=560&fit=crop" alt="Verdant Market" class="portfolio-img">
+          <div class="portfolio-overlay">
+            <span class="portfolio-tag">E-Commerce &bull; Sustainability</span>
+            <h3>Verdant Market</h3>
+            <p>Sustainable shopping with AR product try-on and carbon footprint tracking</p>
+          </div>
+        </div>
+
+        <!-- Project 4 -->
+        <div class="portfolio-item stagger-child reveal-scale">
+          <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=900&h=560&fit=crop" alt="Volt Analytics" class="portfolio-img">
+          <div class="portfolio-overlay">
+            <span class="portfolio-tag">SaaS &bull; Analytics</span>
+            <h3>Volt Analytics</h3>
+            <p>Real-time analytics dashboard with predictive AI and natural language queries</p>
+          </div>
+        </div>
+
+        <!-- Project 5 -->
+        <div class="portfolio-item stagger-child reveal-scale">
+          <img src="https://images.unsplash.com/photo-1487958449943-2429e8be8625?w=900&h=560&fit=crop" alt="Forma Studio" class="portfolio-img">
+          <div class="portfolio-overlay">
+            <span class="portfolio-tag">Architecture &bull; Portfolio</span>
+            <h3>Forma Studio</h3>
+            <p>Architectural portfolio with 3D building walkthroughs and material configurators</p>
+          </div>
+        </div>
+
+        <!-- Project 6 - Full Width -->
+        <div class="portfolio-item full-width stagger-child reveal-scale">
+          <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=1400&h=600&fit=crop" alt="Nexus Arcade" class="portfolio-img">
+          <div class="case-study-badge">Case Study</div>
+          <div class="portfolio-overlay">
+            <span class="portfolio-tag">Gaming &bull; Web3</span>
+            <h3>Nexus Arcade</h3>
+            <p>A browser-based gaming platform with WebGL-powered mini-games, NFT rewards, and a retro-futuristic aesthetic that defined a generation of web gaming.</p>
+          </div>
+        </div>
+
+        <!-- Project 7 -->
+        <div class="portfolio-item stagger-child reveal-scale">
+          <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=900&h=560&fit=crop" alt="Vitalis Health" class="portfolio-img">
+          <div class="portfolio-overlay">
+            <span class="portfolio-tag">Healthcare &bull; App</span>
+            <h3>Vitalis Health</h3>
+            <p>Patient portal with real-time vitals monitoring and AI symptom checker</p>
+          </div>
+        </div>
+
+        <!-- Project 8 -->
+        <div class="portfolio-item stagger-child reveal-scale">
+          <img src="https://images.unsplash.com/photo-1488646953014-85cb44e25828?w=900&h=560&fit=crop" alt="Horizon Travel" class="portfolio-img">
+          <div class="portfolio-overlay">
+            <span class="portfolio-tag">Travel &bull; Booking</span>
+            <h3>Horizon Travel</h3>
+            <p>Immersive travel booking with 360° destination previews and AI itinerary planning</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Metrics -->
+  <section class="section">
+    <div class="section-inner">
+      <div class="stats-grid stagger-parent">
+        <div class="glass-card stat-card stagger-child"><div class="stat-number" data-count="147">0</div><div class="stat-label">Projects Shipped</div></div>
+        <div class="glass-card stat-card stagger-child"><div class="stat-number" data-count="12">0</div><div class="stat-label">Awards Won</div></div>
+        <div class="glass-card stat-card stagger-child"><div class="stat-number" data-count="340">0</div><div class="stat-label">Avg. Conversion Lift %</div></div>
+        <div class="glass-card stat-card stagger-child"><div class="stat-number" data-count="23">0</div><div class="stat-label">Countries Served</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section" style="text-align: center;">
+    <div class="section-inner reveal">
+      <span class="section-label">Your Project Next?</span>
+      <h2 class="section-title" style="margin-bottom: 1.5rem;">Let's add your story to our <span class="text-gradient-animated">portfolio</span></h2>
+      <a href="contact.html" class="btn-primary magnetic" style="font-size: 1.1rem; padding: 1.2rem 2.5rem;">Start Your Project →</a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-grid">
+        <div class="footer-brand"><a href="index.html" class="nav-logo">NEXUS</a><p>A next-generation design studio.</p></div>
+        <div class="footer-col"><h4>Navigate</h4><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="services.html">Services</a></li><li><a href="portfolio.html">Portfolio</a></li><li><a href="blog.html">Journal</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+        <div class="footer-col"><h4>Services</h4><ul><li><a href="services.html">UI/UX Design</a></li><li><a href="services.html">Web Development</a></li><li><a href="services.html">3D & Motion</a></li><li><a href="services.html">Brand Identity</a></li></ul></div>
+        <div class="footer-col"><h4>Connect</h4><ul><li><a href="#">Twitter / X</a></li><li><a href="#">Instagram</a></li><li><a href="#">Dribbble</a></li><li><a href="#">GitHub</a></li></ul></div>
+      </div>
+      <div class="footer-bottom"><span>&copy; 2026 NEXUS Studio. All rights reserved.</span><div class="footer-socials"><a href="#">𝕏</a><a href="#">◎</a><a href="#">◉</a><a href="#">⌘</a></div></div>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
